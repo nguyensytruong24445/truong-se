@@ -1,0 +1,6 @@
+{
+  "name": "Kho Lưu Trữ Thiết Giáp Thế Giới",
+  "description": "Trang tra cứu và đối chiếu các dòng xe tăng chiến đấu chủ lực của các quốc gia, bao gồm kiểu dáng, trọng lượng, cỡ nòng pháo chính và quốc gia sở hữu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
